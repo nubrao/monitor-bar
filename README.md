@@ -17,6 +17,13 @@ enquanto o painel está aberto. O número da barra usa as APIs do kernel e custa
 ./build.sh --install  # copia para ~/Applications e abre
 ```
 
+O ícone do app (`Resources/AppIcon.icns`) é desenhado por código em `Tools/make-icon.swift`, sem
+imagem de terceiros. Para gerar de novo depois de mudar o desenho:
+
+```sh
+./Tools/make-icns.sh
+```
+
 Diagnóstico sem interface:
 
 ```sh
